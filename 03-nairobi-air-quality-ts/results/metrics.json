@@ -1,0 +1,60 @@
+{
+  "series_hours": 10000,
+  "test_hours": 480,
+  "horizons": {
+    "1h": {
+      "Persistence": {
+        "mae": 9.938,
+        "rmse": 12.439
+      },
+      "Ridge(24 lags)": {
+        "mae": 6.892,
+        "rmse": 8.84
+      },
+      "AR(24)": {
+        "mae": 6.893,
+        "rmse": 8.84
+      },
+      "ARMA(2,1)": {
+        "mae": 7.48,
+        "rmse": 9.429
+      }
+    },
+    "6h": {
+      "Persistence": {
+        "mae": 11.516,
+        "rmse": 14.393
+      },
+      "Ridge(24 lags)": {
+        "mae": 6.866,
+        "rmse": 8.819
+      },
+      "AR(24)": {
+        "mae": 6.897,
+        "rmse": 8.869
+      },
+      "ARMA(2,1)": {
+        "mae": 7.7,
+        "rmse": 9.749
+      }
+    },
+    "24h": {
+      "Persistence": {
+        "mae": 9.056,
+        "rmse": 11.472
+      },
+      "Ridge(24 lags)": {
+        "mae": 6.983,
+        "rmse": 8.862
+      },
+      "AR(24)": {
+        "mae": 6.969,
+        "rmse": 8.829
+      },
+      "ARMA(2,1)": {
+        "mae": 7.645,
+        "rmse": 9.618
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "audit": {
+    "raw_rows": 2100,
+    "clean_rows": 1146
+  },
+  "variance_decomposition_log_price": {
+    "r2_area_only": 0.3804,
+    "r2_state_only": 0.0584,
+    "r2_area_state_type": 0.5675,
+    "pearson_area_vs_price": 0.6111
+  },
+  "top_states_median_usd_per_m2": {
+    "Distrito Federal": 955.88,
+    "Guerrero": 707.94,
+    "Quintana Roo": 694.68,
+    "Estado de M\u00e9xico": 664.12,
+    "Jalisco": 647.53,
+    "Quer\u00e9taro": 645.41,
+    "Puebla": 639.92,
+    "Morelos": 622.02,
+    "Chiapas": 586.53,
+    "Nuevo Le\u00f3n": 578.16,
+    "Tabasco": 570.77,
+    "Tamaulipas": 530.92
+  }
+}

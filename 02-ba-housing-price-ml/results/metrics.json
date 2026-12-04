@@ -1,0 +1,103 @@
+{
+  "audit": {
+    "raw_capital_federal_apts": 10284,
+    "clean_rows": 8075,
+    "n_neighborhoods": 56
+  },
+  "kfold_5": {
+    "Mean baseline": {
+      "mae_mean": 108993.8,
+      "mae_std": 2113.9,
+      "rmse_mean": 180994.9,
+      "r2_mean": -0.0
+    },
+    "OLS (area only)": {
+      "mae_mean": 54869.8,
+      "mae_std": 1463.5,
+      "rmse_mean": 103956.5,
+      "r2_mean": 0.67
+    },
+    "OLS (area + geo + neighborhood)": {
+      "mae_mean": 47594.9,
+      "mae_std": 910.2,
+      "rmse_mean": 86100.3,
+      "r2_mean": 0.773
+    },
+    "Ridge (alpha=10)": {
+      "mae_mean": 47222.7,
+      "mae_std": 990.9,
+      "rmse_mean": 86231.3,
+      "r2_mean": 0.773
+    },
+    "Lasso (alpha=100)": {
+      "mae_mean": 47203.3,
+      "mae_std": 1030.8,
+      "rmse_mean": 86402.9,
+      "r2_mean": 0.772
+    },
+    "HistGradientBoosting": {
+      "mae_mean": 37554.2,
+      "mae_std": 281.9,
+      "rmse_mean": 73250.3,
+      "r2_mean": 0.835
+    }
+  },
+  "group_kfold_5_unseen_neighborhoods": {
+    "Mean baseline": {
+      "mae_mean": 110988.8,
+      "mae_std": 22582.5,
+      "rmse_mean": 174052.5,
+      "r2_mean": -0.155
+    },
+    "OLS (area only)": {
+      "mae_mean": 56106.2,
+      "mae_std": 11930.2,
+      "rmse_mean": 103142.6,
+      "r2_mean": 0.555
+    },
+    "OLS (area + geo + neighborhood)": {
+      "mae_mean": 55251.5,
+      "mae_std": 11857.8,
+      "rmse_mean": 100074.9,
+      "r2_mean": 0.599
+    },
+    "Ridge (alpha=10)": {
+      "mae_mean": 53586.8,
+      "mae_std": 13129.7,
+      "rmse_mean": 99333.4,
+      "r2_mean": 0.611
+    },
+    "Lasso (alpha=100)": {
+      "mae_mean": 51856.1,
+      "mae_std": 15313.9,
+      "rmse_mean": 98780.6,
+      "r2_mean": 0.626
+    },
+    "HistGradientBoosting": {
+      "mae_mean": 47158.4,
+      "mae_std": 16775.4,
+      "rmse_mean": 96637.6,
+      "r2_mean": 0.649
+    }
+  },
+  "top_premium_neighborhoods_usd": {
+    "Puerto Madero": 295204.0,
+    "Las Ca\u00f1itas": 59375.0,
+    "Palermo": 51880.0,
+    "Recoleta": 35434.0,
+    "Belgrano": 29792.0,
+    "Liniers": 29414.0,
+    "Villa Luro": 27568.0,
+    "Nu\u00f1ez": 23633.0
+  },
+  "top_discount_neighborhoods_usd": {
+    "Boca": -65781.0,
+    "Once": -65313.0,
+    "Congreso": -51645.0,
+    "Balvanera": -51306.0,
+    "San Nicol\u00e1s": -49098.0,
+    "Monserrat": -48368.0,
+    "Centro / Microcentro": -44734.0,
+    "Pompeya": -33011.0
+  }
+}

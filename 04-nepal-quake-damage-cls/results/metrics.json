@@ -1,0 +1,49 @@
+{
+  "sql_benchmark": {
+    "rows_joined": 234824,
+    "duckdb_seconds": 1.122,
+    "sqlite_seconds": 3.526,
+    "speedup_vs_sqlite": 3.14
+  },
+  "modeling_sample_rows": 60000,
+  "class_distribution": {
+    "Severe (G4-G5)": 32971,
+    "Moderate (G3)": 14704,
+    "Low (G1-G2)": 12325
+  },
+  "cv_5fold_pre_eq": {
+    "Majority baseline": {
+      "accuracy_mean": 0.5495,
+      "macro_f1_mean": 0.2364
+    },
+    "Logistic Regression": {
+      "accuracy_mean": 0.5299,
+      "macro_f1_mean": 0.5092
+    },
+    "Decision Tree (depth=8)": {
+      "accuracy_mean": 0.6162,
+      "macro_f1_mean": 0.4486
+    },
+    "HistGradientBoosting": {
+      "accuracy_mean": 0.6224,
+      "macro_f1_mean": 0.4692
+    }
+  },
+  "leakage_audit": {
+    "pre_eq_only_accuracy": 0.6224,
+    "with_post_eq_leakage_accuracy": 0.7026,
+    "inflated_gap_pts": 8.0
+  },
+  "top_permutation_features": {
+    "district_id": 0.0547,
+    "roof_type": 0.0147,
+    "height_ft_pre_eq": 0.0128,
+    "foundation_type": 0.0126,
+    "age_building": 0.011,
+    "superstructure": 0.0093,
+    "ground_floor_type": 0.0088,
+    "other_floor_type": 0.0076,
+    "plinth_area_sq_ft": 0.0074,
+    "count_floors_pre_eq": 0.0073
+  }
+}
