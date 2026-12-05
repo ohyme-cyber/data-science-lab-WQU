@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Applied Data Science Lab Portfolio (WQU Track)
 
 Personal machine learning & data science portfolio tracking independent, production-structured implementations inspired by the **WorldQuant University (WQU) Applied Data Science Lab** curriculum (8 end-to-end projects across 2 units).

@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Buenos Aires Apartment Valuation: Regularization & Spatial Generalization
 
 Predicting apartment sale prices across **8,075 Capital Federal listings (56 neighborhoods)** using leakage-free `scikit-learn` pipelines. Adding geospatial + neighborhood encodings and regularization cuts 5-fold MAE from **\$108,994 (mean baseline) to \$47,203 (Lasso)** and **\$37,554 (HistGradientBoosting)**, while `GroupKFold` exposes the true generalization gap when predicting in **unseen neighborhoods**.

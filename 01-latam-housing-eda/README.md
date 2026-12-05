@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Latin America Housing Market EDA & Variance Decomposition
 
 Exploratory analysis and statistical variance decomposition of **1,146 cleaned Mexican real estate listings** (from 2,100 raw records). Quantifies how property size (`area_m2`) and state-level location jointly explain **56.8% of log-price variance** ($R^2 = 0.5675$).

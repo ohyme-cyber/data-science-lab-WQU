@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Predicting Earthquake Building Damage with DuckDB & Leakage Auditing
 
 End-to-end relational SQL extraction and multi-class severity modeling on **234,824 building records** from the 2015 Nepal Earthquake Open Data. Direct-CSV **DuckDB joins execute 3.14× faster than indexed SQLite** (`1.122s` vs `3.526s`), and an explicit **data leakage audit** reveals that leaving post-earthquake inspection columns in the feature set artificially inflates accuracy by **+8.0 percentage points** (`62.24% → 70.26%`).

@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md)
+
 # Nairobi PM2.5 Time-Series Forecasting (Walk-Forward Validation)
 
 Multi-horizon hourly PM2.5 forecasting on **10,000 sensor hours** from Nairobi using **strictly causal lag pipelines** and **480-hour (20-day) walk-forward validation**. Capturing the 24-hour diurnal cycle with **Ridge(24 lags) / AR(24)** reduces forecast MAE by **30.7% at 1h** (`9.94 → 6.89 µg/m³`) and **40.4% at 6h** (`11.52 → 6.87 µg/m³`) over a persistence baseline.
